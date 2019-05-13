@@ -1,3 +1,5 @@
+# PyTorch数据加载教程 
+
 ### 1 先使用torchvision.datasets中的接口创建Dataset类
 
 举几个常见的Dataset类：
@@ -13,17 +15,11 @@
 - torchvision.datasets.ImageFolder
   - 一种通用的图片数据集存储格式，可用于读取ImageNet这样的数据集
   - 路径形如：
-
     - root/dog/xxx.png
-
     - root/dog/xxy.png
-
     - root/dog/xxz.png
-
     - root/cat/123.png
-
     - root/cat/nsdf3.png
-
     - root/cat/asd932_.png
 
 也可实现自己的Dataset类，但要继承torch.utils.data.Dataset这个父类，并重写这三个方法
