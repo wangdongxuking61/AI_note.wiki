@@ -1,14 +1,14 @@
 欢迎大家来到我的wiki，这里我将展示我的学习笔记。
 
-## 数据生成
+数据生成
 
 - （TODO）(半)自动化标注
 - GAN样本生成
 
-## 模型训练
+模型训练
 
 - 单卡性能优化
-  - [数据加载IO优化]([https://github.com/wangdongxuking61/AI_note/wiki/%E6%95%B0%E6%8D%AE%E5%8A%A0%E8%BD%BDIO%E4%BC%98%E5%8C%96](https://github.com/wangdongxuking61/AI_note/wiki/数据加载IO优化))
+  - 数据加载IO优化
   - （TODO）混合精度训练
   - 卷积加速等基于GPU/FPGA/D芯片的优化加速
   - 算子融合
@@ -30,7 +30,7 @@
     - google
     - 旷视
 
-## 模型部署
+模型部署
 
 - 模型压缩
   - （TODO）DEEP COMPRESSION
@@ -45,7 +45,7 @@
 - 对抗样本攻击（to write）
   - 反演到训练时
 
-## 算法
+算法
 
 - （TODO）机器学习
 - CV
