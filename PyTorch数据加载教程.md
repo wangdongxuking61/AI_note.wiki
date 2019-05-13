@@ -1,5 +1,3 @@
-# PyTorch数据加载教程 
-
 ### 1 先使用torchvision.datasets中的接口创建Dataset类
 
 举几个常见的Dataset类：
